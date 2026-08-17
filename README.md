@@ -3,6 +3,7 @@ A Codex Pet inspired by Late from Roco Kingdom: World.
 
 # Preview
 ![Late Codex Pet Preview](preview_jump.gif)
+
 A fan-made animated Codex desktop companion based on Late (拉特).
 
 # Features
